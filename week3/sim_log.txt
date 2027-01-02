@@ -1,0 +1,12 @@
+
+VCD info: dumpfile alu.vcd opened for output.
+Starting ALU Exhaustive Verification...
+Total combinations: 4096
+----------------------------------------
+Total Tests       = 4096
+Total Mismatches  = 0
+OVERALL RESULT: PASS
+----------------------------------------
+testbench.sv:162: $finish called at 2048000 (1ps)
+Finding VCD file...
+./alu.vcd
